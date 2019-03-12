@@ -1,4 +1,7 @@
 Tracking the discussion around sc3-plugins, proposals for change, challenges ahead, words of caution, etc.
+A WIP... 
+The format is to list concerns, and that should be duplicated in each proposal, addressing each concern in turn.
+the idea is to list the primary concerns voiced by all, updating the  update as new information comes in
 
 # Instigating Concerns
 1. 
